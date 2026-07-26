@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/iterable-filter",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Lazily filter iterable values with type-guard support.",
   "keywords": [
     "filter",
